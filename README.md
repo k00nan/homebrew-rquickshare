@@ -22,5 +22,3 @@ brew upgrade --cask rquickshare
 brew uninstall --cask rquickshare
 brew untap k00nan/rquickshare
 ```
-
-
