@@ -18,6 +18,5 @@ cask "rquickshare" do
   app "RQuickShare.app"
 
   # No zap stanza required
-  # Documentation: https://docs.brew.sh/Cask-Cookbook#stanza-zap
-  # zap trash: ""
+
 end
